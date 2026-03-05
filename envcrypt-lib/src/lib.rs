@@ -109,7 +109,7 @@ pub struct EnvcryptLoader {
 }
 
 impl EnvcryptLoader {
-    /// Create loader from config file (default: ~/config/envrypt.yaml)
+    /// Create loader from config file (default: ~/.envcrypt.yaml)
     pub fn from_config(path: Option<&Path>) -> Result<Self> {
         let config = Config::load(path)?;
         Self::from_key(&config.key)

@@ -28,7 +28,7 @@ enum Commands {
         #[arg(short, long)]
         generate: bool,
 
-        /// Config file path (default: ~/config/envrypt.yaml)
+        /// Config file path (default: ~/.envcrypt.yaml)
         #[arg(short, long)]
         config: Option<PathBuf>,
     },
